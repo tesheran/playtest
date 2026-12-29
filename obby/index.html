@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    <script src="./old-phones.js"></script>
+        <meta charset="UTF-8" />
+        <meta name="robots" content="noindex, nofollow" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+        <meta name="theme-color" content="#ff9fd6" />
+        <title>Obby: Eat to Grow +1</title>
+        <!-- Critical CSS inline: the loading screen (art + progress bar, never a blank screen) paints before any JS or Bridge request. -->
+        <style>html,body{touch-action:none;overscroll-behavior:none;background:linear-gradient(#ffb3d0,#ffe9e6);height:100%;margin:0;overflow:hidden}#loading{z-index:50;background:linear-gradient(#ffb3d0,#ffe9e6 70%,#ff9dbf 70.2%);place-items:center;transition:opacity .3s;display:grid;position:fixed;top:0;bottom:0;left:0;right:0}#loading.done{opacity:0;pointer-events:none}#loading .box{justify-items:center;gap:22px;width:190px;display:grid}#loading b{color:#fff;-webkit-text-stroke:6px #1f5bff;paint-order:stroke fill;white-space:nowrap;margin-top:-14px;font:900 34px/1 Arial Rounded MT Bold,Segoe UI Black,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}#loading .orb{filter:drop-shadow(0 8px 12px #0d2f9a33);width:210px;height:210px;animation:.9s ease-in-out infinite alternate pulse}#loading .track{box-sizing:border-box;background:#fff;border-radius:12px;width:100%;height:22px;padding:4px;overflow:hidden;box-shadow:0 0 0 4px #1f5bff,0 6px 12px #0d2f9a33}#loading-bar{transform-origin:0;background:#1f5bff;border-radius:8px;height:100%;transition:transform .2s;transform:scaleX(0)}#loading-text{color:#1f5bff;text-align:center;min-height:1.2em;margin:0;font:800 18px/1.15 Arial Rounded MT Bold,Segoe UI,Roboto,Noto Sans,system-ui,-apple-system,BlinkMacSystemFont,Ubuntu,Cantarell,Helvetica Neue,sans-serif}#loading-text:empty{display:none}@keyframes pulse{0%{transform:rotate(-5deg)}to{transform:rotate(5deg)scale(1.04)}}@media (prefers-reduced-motion:reduce){#loading .orb{animation:none}}</style>
+      <script type="module" crossorigin src="./assets/index-j-8Fsihn.js"></script>
+      <link rel="modulepreload" crossorigin href="./assets/engine-CF0AGVeD.js">
+      <link rel="stylesheet" crossorigin href="./assets/style-C4Sd-KxB.css">
+    </head>
+    <body>
+        <canvas id="application-canvas" tabindex="0" aria-label="Game"></canvas>
+        <div id="loading" role="progressbar" aria-label="Loading">
+            <div class="box">
+                <img crossorigin="anonymous" class="orb" src="./ui/frog.webp" alt="" />
+                <b>Eat to Grow</b>
+                <div class="track"><div id="loading-bar"></div></div>
+                <p id="loading-text"></p>
+            </div>
+        </div>
+    </body>
+</html>
